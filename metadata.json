@@ -1,0 +1,6 @@
+{
+  "name": "Xikmado Cajiib Ah",
+  "description": "A beautiful, minimalist Somali wisdom application presenting daily inspirational quotes with local favorite saving, search, random selection, and elegant dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
